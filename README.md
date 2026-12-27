@@ -2,7 +2,7 @@
 
 **I build LLM agents, RAG and GraphRAG systems, and automation for document-heavy, regulated workflows.**
 
-I hold a technologist degree in Systems Analysis and Development (UNINTER) and a postgraduate specialization in Applied Artificial Intelligence (UFPR), and I'm now pursuing a second one, in Generative AI (UFPR). At the Innovation Studio of the Paraná State Court of Audit (TCE-PR), I develop generative AI tools that support audit work. I've been a public servant at the Federal University of Paraná (UFPR) since 2017, where I research AI for administrative processes. I also hold a BA in Social Sciences and spent three years on household surveys and territorial mapping at IBGE, Brazil's national statistics office.
+I hold a technologist degree in Systems Analysis and Development (UNINTER) and a postgraduate specialization in Applied Artificial Intelligence (UFPR), and I'm now pursuing a second one, in Generative AI (UFPR). At the Paraná State Court of Audit (TCE-PR), I'm an AI developer intern in CAUD, in partnership with the Innovation Studio, building generative AI tools that support audit work. I've been a public servant at the Federal University of Paraná (UFPR) since 2017, where I research AI for administrative processes. I also hold a BA in Social Sciences and spent three years on household surveys and territorial mapping at IBGE, Brazil's national statistics office.
 
 I like systems that show where every answer came from and leave the decision with the person who is accountable for it.
 
@@ -14,15 +14,15 @@ Curitiba, Brazil (UTC−3) · [LinkedIn](https://www.linkedin.com/in/lucas-marti
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**AI_Personal_Trainer_App**](https://github.com/lucasmsorrentino/AI_Personal_Trainer_App) | An AI acting as a personal strength coach: an LLM plans the training, rules in code validate it, and a Flutter app (fork of wger) trains offline on Android. | Python, Flutter, PowerSync, Docker |
 | [**ufpr-rag-api**](https://github.com/lucasmsorrentino/ufpr-rag-api) | Q&A over ~3,400 UFPR regulations (35k indexed chunks) with mandatory source citation. Two VMs on Oracle Cloud: the model sits on a private network with no exposed port. [Live app](https://ufpr-rag.tail9f5159.ts.net) | FastAPI, LanceDB, multilingual-e5-large, NVIDIA NIM |
 | [**monitor_concursos_ti**](https://github.com/lucasmsorrentino/monitor_concursos_ti) | Hybrid deterministic + LLM monitor across three public job exam sources: deterministic parsing for high-volume listings, LLM extraction for unstructured prose, cross-source entity deduplication, per-source health diagnostics, and Telegram alerts only when the exam stage advances. 272 tests. | Python, LangChain (Ollama / LiteLLM / Claude), BeautifulSoup, SQLite, pytest |
-| [**AgenteAgenda**](https://github.com/lucasmsorrentino/AgenteAgenda) | Personal Telegram agent connecting Google Calendar and Anytype, with natural-language recurrence and semantic search over notes. | Python, Claude Code (headless), APScheduler |
+| [**AgenteAgenda**](https://github.com/lucasmsorrentino/AgenteAgenda) | Personal Telegram agent connecting Google Calendar and the notes vault (Obsidian), with natural-language recurrence and semantic search over notes. | Python, Claude Code (headless), APScheduler |
 | [**observatorio-digital-bigdata-arch**](https://github.com/lucasmsorrentino/observatorio-digital-bigdata-arch) | Lambda architecture for monitoring disinformation and bot networks on social media. | Kafka, Spark, HDFS, polyglot persistence |
 | [**agente-normas-ufpr**](https://github.com/lucasmsorrentino/agente-normas-ufpr) | Agent that answers questions about UFPR regulations: it cites the rule, says whether it is in force on the date asked and never decides the request. Runs an open model on Colab, no API key. | LangChain, LangGraph, MCP, Ollama |
 | [**busca-normas-ufpr**](https://github.com/lucasmsorrentino/busca-normas-ufpr) | Study: does the official one-line summary find the resolution? A ladder of retrieval methods, from TF-IDF and BM25 to vectors, fusion and LLM re-ranking. | BM25, RRF, embeddings, GitHub Actions |
-| [**appCreche** (CMEI Conecta)](https://github.com/lucasmsorrentino/appCreche) | Digital diary between public daycare centers and families: staff post notices and log routines and health, each family sees only their own children (enforced in the API). Browser demo mode. | Flutter, FastAPI, SQLModel, JWT |
-| [**AI_Personal_Trainer_App**](https://github.com/lucasmsorrentino/AI_Personal_Trainer_App) | Personal strength coach: an LLM plans the training, rules in code validate it, and a Flutter app (fork of wger) trains offline on Android. | Python, Flutter, PowerSync, Docker |
 | [**pklot-troca-lm-head**](https://github.com/lucasmsorrentino/pklot-troca-lm-head) | Swaps the LM head of GIT for a binary head to classify parking spots on PKLot; holds F1 0.993 when the parking lot changes, against 0.944 for a MobileNetV3. | PyTorch, Transformers |
+| [**appCreche** (CMEI Conecta)](https://github.com/lucasmsorrentino/appCreche) | Digital diary between public daycare centers and families: staff post notices and log routines and health, each family sees only their own children (enforced in the API). Browser demo mode. | Flutter, FastAPI, SQLModel, JWT |
 
 Also: [ProdGenAI](https://github.com/lucasmsorrentino/ProdGenAI) (Llama 3.3 70B chatbot in production), [visuDados-storyTelling](https://github.com/lucasmsorrentino/visuDados-storyTelling) (SUS data storytelling) and [coachman](https://github.com/lucasmsorrentino/coachman) (a maze game in Python that runs in the browser).
 
@@ -59,7 +59,7 @@ Interests: human-in-the-loop LLM agents, automatic prompt optimization, hybrid v
 
 **Construo agentes de LLM, sistemas de RAG e automações para processos regulados e cheios de documentos.**
 
-Sou tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) e especialista em Inteligência Artificial Aplicada (UFPR), e curso uma segunda especialização, em IA Generativa (UFPR). No Estúdio de Inovação do Tribunal de Contas do Estado do Paraná (TCE-PR), desenvolvo ferramentas de IA generativa de apoio à auditoria. Sou servidor da Universidade Federal do Paraná (UFPR) desde 2017, onde pesquiso IA para processos administrativos. Também sou bacharel em Ciências Sociais e trabalhei três anos no IBGE, com pesquisas domiciliares e base territorial.
+Sou tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) e especialista em Inteligência Artificial Aplicada (UFPR), e curso uma segunda especialização, em IA Generativa (UFPR). No Tribunal de Contas do Estado do Paraná (TCE-PR), sou estagiário de desenvolvimento de IA na CAUD, em parceria com o Estúdio de Inovação, e desenvolvo ferramentas de IA generativa de apoio à auditoria. Sou servidor da Universidade Federal do Paraná (UFPR) desde 2017, onde pesquiso IA para processos administrativos. Também sou bacharel em Ciências Sociais e trabalhei três anos no IBGE, com pesquisas domiciliares e base territorial.
 
 Gosto de sistemas que mostram de onde tiraram cada resposta e que deixam a decisão com quem é responsável por ela.
 
@@ -69,15 +69,15 @@ Curitiba, Brasil · [LinkedIn](https://www.linkedin.com/in/lucas-martins-sorrent
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [**AI_Personal_Trainer_App**](https://github.com/lucasmsorrentino/AI_Personal_Trainer_App) | Uma IA no papel de treinador pessoal de força: o LLM planeja o treino, regras em código validam e um app Flutter (fork do wger) treina offline no Android. | Python, Flutter, PowerSync, Docker |
 | [**ufpr-rag-api**](https://github.com/lucasmsorrentino/ufpr-rag-api) | Perguntas e respostas sobre ~3.400 normas da UFPR (35 mil trechos indexados), com citação obrigatória da fonte. Duas VMs na Oracle Cloud: o modelo fica numa rede privada, sem porta exposta. [App no ar](https://ufpr-rag.tail9f5159.ts.net) | FastAPI, LanceDB, multilingual-e5-large, NVIDIA NIM |
 | [**monitor_concursos_ti**](https://github.com/lucasmsorrentino/monitor_concursos_ti) | Monitor híbrido (determinístico + LLM) em três fontes de concursos públicos: parsing determinístico para listagens de alto volume, extração via LLM para prosa livre, deduplicação de órgãos entre fontes, diagnóstico de saúde por fonte e alertas no Telegram só quando a fase avança. 272 testes. | Python, LangChain (Ollama / LiteLLM / Claude), BeautifulSoup, SQLite, pytest |
-| [**AgenteAgenda**](https://github.com/lucasmsorrentino/AgenteAgenda) | Agente pessoal no Telegram que liga Google Calendar e Anytype, com recorrência em linguagem natural e busca semântica nas notas. | Python, Claude Code (headless), APScheduler |
+| [**AgenteAgenda**](https://github.com/lucasmsorrentino/AgenteAgenda) | Agente pessoal no Telegram que liga Google Calendar e a base de notas (Obsidian), com recorrência em linguagem natural e busca semântica nas notas. | Python, Claude Code (headless), APScheduler |
 | [**observatorio-digital-bigdata-arch**](https://github.com/lucasmsorrentino/observatorio-digital-bigdata-arch) | Arquitetura Lambda para monitorar desinformação e redes de bots em mídias sociais. | Kafka, Spark, HDFS, persistência poliglota |
 | [**agente-normas-ufpr**](https://github.com/lucasmsorrentino/agente-normas-ufpr) | Agente que responde sobre as normas da UFPR: cita a norma, diz se ela vale na data da consulta e nunca decide o pedido. Modelo aberto no Colab, sem chave de API. | LangChain, LangGraph, MCP, Ollama |
 | [**busca-normas-ufpr**](https://github.com/lucasmsorrentino/busca-normas-ufpr) | Estudo: a ementa oficial acha a resolução? Uma escada de métodos de busca, do TF-IDF e BM25 aos vetores, fusões e reordenamento por LLM. | BM25, RRF, embeddings, GitHub Actions |
-| [**appCreche** (CMEI Conecta)](https://github.com/lucasmsorrentino/appCreche) | Agenda digital entre creche pública e famílias: a equipe publica avisos e registra rotina e saúde, e cada família vê só os próprios filhos (regra garantida na API). Modo demonstração no navegador. | Flutter, FastAPI, SQLModel, JWT |
-| [**AI_Personal_Trainer_App**](https://github.com/lucasmsorrentino/AI_Personal_Trainer_App) | Treinador de força pessoal: o LLM planeja o treino, regras em código validam e um app Flutter (fork do wger) treina offline no Android. | Python, Flutter, PowerSync, Docker |
 | [**pklot-troca-lm-head**](https://github.com/lucasmsorrentino/pklot-troca-lm-head) | Troca a LM Head do GIT por uma cabeça binária para classificar vagas do PKLot; mantém F1 de 0,993 ao trocar de estacionamento, contra 0,944 de uma MobileNetV3. | PyTorch, Transformers |
+| [**appCreche** (CMEI Conecta)](https://github.com/lucasmsorrentino/appCreche) | Agenda digital entre creche pública e famílias: a equipe publica avisos e registra rotina e saúde, e cada família vê só os próprios filhos (regra garantida na API). Modo demonstração no navegador. | Flutter, FastAPI, SQLModel, JWT |
 
 Também: [ProdGenAI](https://github.com/lucasmsorrentino/ProdGenAI) (chatbot com Llama 3.3 70B em produção), [visuDados-storyTelling](https://github.com/lucasmsorrentino/visuDados-storyTelling) (storytelling com dados do SUS) e [coachman](https://github.com/lucasmsorrentino/coachman) (jogo de labirinto em Python que roda no navegador).
 
@@ -95,7 +95,7 @@ Interesses: agentes de LLM com supervisão humana, otimização automática de p
 
 **Agentes de LLM:** LangGraph (multiagente, execução em paralelo), Pydantic AI, Claude Agent SDK, Claude Code (skills, hooks, subagentes, modo headless), tool calling, Microsoft Copilot Studio<br>
 **Padrões de agentes:** RAG, GraphRAG, RAPTOR, Self-Refine, Reflexion, cascata de modelos com fallback, revisão humana, proteção contra prompt injection<br>
-**Provedores de modelos:** Anthropic, OpenAI and Azure OpenAI, Google Gemini, NVIDIA NIM, OpenRouter, DeepSeek, MiniMax e modelos locais via Ollama, roteados pelo LiteLLM<br>
+**Provedores de modelos:** Anthropic, OpenAI e Azure OpenAI, Google Gemini, NVIDIA NIM, OpenRouter, DeepSeek, MiniMax e modelos locais via Ollama, roteados pelo LiteLLM<br>
 **Dados e busca:** Python, LangChain, LanceDB, Milvus, Pinecone, Neo4j, TensorFlow/Keras, pandas, R<br>
 **Back-end e infraestrutura:** FastAPI, Flask, SQL Server, SQLite, Docker, Oracle Cloud, Tailscale<br>
 **Também:** JavaScript, Flutter, C#/.NET, Microsoft Power Platform, Playwright, browser-use, Hermes, OpenCode, LLMs chineses e de código aberto e harnesses para agentes
