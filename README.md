@@ -2,7 +2,7 @@
 
 **I build LLM agents, RAG and GraphRAG systems, and automation for document-heavy, regulated workflows.**
 
-I hold a technologist degree in Systems Analysis and Development (UNINTER) and a postgraduate specialization in Applied Artificial Intelligence (UFPR), and I'm now pursuing a second one, in Generative AI (UFPR). At the Innovation Studio of the Paraná State Court of Audit (TCE-PR), I develop generative AI tools that support audit work. I've been a public servant at the Federal University of Paraná (UFPR) since 2017, where I research AI for administrative processes. I also hold a BA in Social Sciences and spent three years on household surveys and territorial mapping at IBGE, Brazil's national statistics office.
+I hold a technologist degree in Systems Analysis and Development (UNINTER) and a postgraduate specialization in Applied Artificial Intelligence (UFPR), and I'm now pursuing a second one, in Generative AI (UFPR). At the Paraná State Court of Audit (TCE-PR), I work in CAUD, in partnership with the Innovation Studio, developing generative AI tools that support audit work. I've been a public servant at the Federal University of Paraná (UFPR) since 2017, where I research AI for administrative processes. I also hold a BA in Social Sciences and spent three years on household surveys and territorial mapping at IBGE, Brazil's national statistics office.
 
 I like systems that show where every answer came from and leave the decision with the person who is accountable for it.
 
@@ -59,7 +59,7 @@ Interests: human-in-the-loop LLM agents, automatic prompt optimization, hybrid v
 
 **Construo agentes de LLM, sistemas de RAG e automações para processos regulados e cheios de documentos.**
 
-Sou tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) e especialista em Inteligência Artificial Aplicada (UFPR), e curso uma segunda especialização, em IA Generativa (UFPR). No Estúdio de Inovação do Tribunal de Contas do Estado do Paraná (TCE-PR), desenvolvo ferramentas de IA generativa de apoio à auditoria. Sou servidor da Universidade Federal do Paraná (UFPR) desde 2017, onde pesquiso IA para processos administrativos. Também sou bacharel em Ciências Sociais e trabalhei três anos no IBGE, com pesquisas domiciliares e base territorial.
+Sou tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) e especialista em Inteligência Artificial Aplicada (UFPR), e curso uma segunda especialização, em IA Generativa (UFPR). No Tribunal de Contas do Estado do Paraná (TCE-PR), trabalho na CAUD, em parceria com o Estúdio de Inovação, desenvolvendo ferramentas de IA generativa de apoio à auditoria. Sou servidor da Universidade Federal do Paraná (UFPR) desde 2017, onde pesquiso IA para processos administrativos. Também sou bacharel em Ciências Sociais e trabalhei três anos no IBGE, com pesquisas domiciliares e base territorial.
 
 Gosto de sistemas que mostram de onde tiraram cada resposta e que deixam a decisão com quem é responsável por ela.
 
